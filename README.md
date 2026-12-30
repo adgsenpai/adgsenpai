@@ -58,8 +58,9 @@ ADGSTUDIOS is my technology company focused on building **software, AI systems, 
 - 🌐 Web & Mobile Applications
 - 🧪 Experimental Technology & R&D
 
-**ADGSTUDIOS:**  
-https://adgstudios.co.za/
+[ADGSTUDIOS](https://adgstudios.co.za/) · [Engineering blog](https://adgstudios.co.za/blog) · [Free browser tools](https://adgstudios.co.za/tools)
+
+One project you can try is [AnimeFlix](https://animeflix.page/). Browse the [release schedule](https://animeflix.page/schedule) or build a watchlist for the season.
 
 ---
 
